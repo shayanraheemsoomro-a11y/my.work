@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<style>
+		/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 60px;
+  background: #0B0F14; /* Premium Black */
+}
+
+/* Nav Links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 35px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #C9A24D; 
+}
+
+/* Button */
+.nav-btn {
+  padding: 10px 22px;
+  background: #C9A24D;
+  color: #0B0F14;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.nav-btn:hover {
+  background: #b8933f;
+}
+
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+
+	</style>
+</head>
+<body>
+ <div class="navbar">
+
+  <ul class="nav-links">
+    <li><a href="home.html">Home</a></li>
+    <li><a href="collection.html">Collection</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+
+  <a href="#" class="nav-btn">Shop Now</a>
+</div>
+
+</body>
+</html>
